@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">SwiftGo</string>
+    <string name="search_apps_hint">Search apps…</string>
+    <string name="all_apps">All Apps</string>
+    <string name="recent_apps">Quick Access</string>
+    <string name="launcher_settings">Launcher Preferences</string>
+    <string name="set_default_home">Set SwiftGo as Default Home</string>
+    <string name="set_default_home_desc">Make SwiftGo your home screen on Redmi A3</string>
+    <string name="wallpaper_title">Wallpaper</string>
+    <string name="transition_title">Page Transition</string>
+    <string name="grid_title">Home Grid</string>
+    <string name="show_labels_title">Show App Labels</string>
+    <string name="show_labels_desc">Display app names beneath icons</string>
+    <string name="pin_to_home">Pin to Home</string>
+    <string name="unpin_from_home">Remove from Home</string>
+    <string name="pin_to_dock">Pin to Dock</string>
+    <string name="unpin_from_dock">Remove from Dock</string>
+    <string name="app_info">App Info</string>
+    <string name="uninstall_app">Uninstall</string>
+    <string name="empty_home_page_title">Clean Workspace</string>
+    <string name="empty_home_page_hint">Swipe up to open all apps, or long-press any app to pin it here.</string>
+    <string name="no_apps_found">No matching apps</string>
+    <string name="clear_search">Clear</string>
+    <string name="open_drawer_cd">Open app drawer</string>
+    <string name="open_settings_cd">Open launcher preferences</string>
+    <string name="refresh_apps_cd">Refresh installed apps</string>
+</resources>
